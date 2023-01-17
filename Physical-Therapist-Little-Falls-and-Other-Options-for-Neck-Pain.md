@@ -31,10 +31,15 @@ It's also possible to do cervical traction at home. There are pulley systems tha
 Our Location: 
 
 **[Clifton Physical Therapy](https://www.cliftonptnj.com/)**
+
 1373 Broad Street Suite 204, Clifton, NJ 07013
 
+
 Phone / Fax : (862) 249-1330
+
 E: **[info@cliftonptnj.com](mailto:info@cliftonptnj.com)**
 
+
 Monday-Friday 8:00 am - 8:00 pm
+
 Saturday Call In For Availability!
